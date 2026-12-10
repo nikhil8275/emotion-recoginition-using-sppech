@@ -1,0 +1,6 @@
+librosa>=0.10.2
+numpy>=1.26
+soundfile>=0.12
+torch>=2.2
+Flask>=3.0
+imageio-ffmpeg>=0.6
